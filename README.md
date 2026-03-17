@@ -42,6 +42,8 @@ npm run start:dev
 ### Download & Mail Form
 **Endpoint:** `POST /forms/download-form`
 
+**PostMan:** `http://localhost:4000/forms/download-form`
+
 **Payload (JSON):**
 ```json
 {
