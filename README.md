@@ -1,8 +1,4 @@
 
-
-
-
-
 # 📄 Form PDF Scraper & Mailer (NestJS)
 
 Ye project ek automated tool hai jo Puppeteer ka use karke multi-page forms ko scan karta hai, unka data extract karta hai, aur ek merged PDF bana kar user ko email kar deta hai.
